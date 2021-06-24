@@ -40,7 +40,7 @@
 
 ４．《実習本番》 次のリンクを起動して，テキストの **実習12.1**〜**実習12.4** を実行してください．（全てのコードセルを実行する）
 * [&raquo; コンピュータ演習](https://colab.research.google.com/github/ktysd/mdyn-sim/blob/master/robo/pend.ipynb)（ロボットシミュレーション） ※クラウド
-  * 実行時のスクリーンショットは [&raquo; こちら](http://htmlpreview.github.com/?https://github.com/ktysd/mdyn-sim/blob/master/robo/pend_output.html)． ※Colab とは若干見た目が異なりますが，コードセルの入出力は同じです．
+  * 実行時のスクリーンショットは [&raquo; こちら](https://htmlpreview.github.io/?https://github.com/ktysd/mdyn-sim/blob/master/robo/pend_output.html)． ※Colab とは若干見た目が異なりますが，コードセルの入出力は同じです．
 
 ５．《小テストの代替》 C-Learning に戻り，アンケートに答えてください．今回のは記名式で，提出状況をチェックします． 
 
