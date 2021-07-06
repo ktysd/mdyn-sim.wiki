@@ -36,7 +36,7 @@
 * [Python / Colab 超入門](https://github.com/ktysd/python-startup/wiki)
   * プログラミング言語 Python と，その実行環境である Colab について速習し，クラウド環境を整えます．
   * ウェブブラウザ上で，全て作業できます．
-  * 不具合がでたら，アンケートに書いてください！　来年度に役立てます！
+* [上記のデモ動画](https://youtu.be/R-Z3gFuoraM)
 
 ４．《実習本番》 次のリンクを起動して，テキストの **実習12.1**〜**実習12.4** を実行してください．（全てのコードセルを実行する）
 * [&raquo; コンピュータ演習](https://colab.research.google.com/github/ktysd/mdyn-sim/blob/master/robo/pend.ipynb)（ロボットシミュレーション） ※クラウド
