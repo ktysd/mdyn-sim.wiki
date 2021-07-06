@@ -33,7 +33,7 @@
 * プログラミングに関する部分は，まずは雰囲気だけで結構です．
 
 ３．《実習準備》 実習の準備をします．次のページを開いて，指示に従ってください．動作確認は Chrome で行いました．
-* [Python / Colab 超入門](https://github.com/ktysd/python-startup/wiki)
+* [Python / Colab 超入門　※デモ動画あり](https://github.com/ktysd/python-startup/wiki)
   * プログラミング言語 Python と，その実行環境である Colab について速習し，クラウド環境を整えます．
   * ウェブブラウザ上で，全て作業できます．
 
