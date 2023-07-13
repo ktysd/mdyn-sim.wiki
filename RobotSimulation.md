@@ -38,6 +38,8 @@
 ４．《実習本番》 次のリンクを起動して，テキストの **実習12.1**〜**実習12.4** を実行してください．（全てのコードセルを実行する）
 * [&raquo; コンピュータ演習](https://colab.research.google.com/github/ktysd/mdyn-sim/blob/master/robo/pend.ipynb)（ロボットシミュレーション） ※クラウド
 
+> <img src="https://user-images.githubusercontent.com/20412953/253427974-7a920177-93f8-4f8a-ab84-ae543aed39db.png" width="30%">
+
 ５．《小テストの代替》 実習が終わったら，C-Learning 第15回のアンケートに答えてください．今回のは記名式で，提出状況をチェックします． 
 
 
