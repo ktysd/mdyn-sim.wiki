@@ -2,7 +2,7 @@
 
 次のリンクをクリックすると，参考プログラムが起動できます．（全てのコードセルを実行する）
 
-* [&raquo; 7章 剛体の運動１　重心運動の例](https://colab.research.google.com/github/ktysd/mdyn-sim/blob/master/center/CenterMotion.ipynb)
+* [&raquo; ７章 剛体の運動１（重心運動の例）](https://colab.research.google.com/github/ktysd/mdyn-sim/blob/master/center/CenterMotion.ipynb)
 
 
 > **注意事項**
