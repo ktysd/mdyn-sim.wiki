@@ -1,4 +1,4 @@
-[[Home|https://github.com/ktysd/mdyn-sim/wiki]]
+[[Home|https://github.com/ktysd-lab/kylec/wiki]]
 
 * [[12章 ロボットシミュレーション|https://github.com/ktysd/mdyn-sim/wiki/RobotSimulation]]
   * [[Python / Colab 超入門|https://github.com/ktysd/python-startup/wiki]]
